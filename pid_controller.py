@@ -1,13 +1,9 @@
 #!/usr/bin/env python3
-"""
-pid_controller.py - PID контролер для плавного управління
-"""
 
 import time
 import numpy as np
 
 class PIDController:
-    """PID контролер для плавного управління дроном"""
     
     def __init__(self, kp: float, ki: float, kd: float):
         """

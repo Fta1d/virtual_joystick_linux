@@ -1,7 +1,4 @@
 #!/usr/bin/env python3
-"""
-main.py - Головний файл для запуску TX12 емулятора
-"""
 
 import argparse
 import sys
@@ -84,7 +81,6 @@ def main():
     
     # Запуск емулятора
     try:
-        # Створюємо емулятор
         emulator = TX12VirtualEmulator(
             ai_port=args.ai_port,
             screen_width=args.screen_width,

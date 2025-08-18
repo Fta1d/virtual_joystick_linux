@@ -8,7 +8,7 @@ import logging
 import numpy as np
 
 # Припускаємо, що клас DroneCommand існує в іншому файлі
-# from drone_command import DroneCommand
+from drone_command import DroneCommand
 
 # --- Mock DroneCommand for testing if not available ---
 class DroneCommand:

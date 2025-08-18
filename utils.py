@@ -1,7 +1,4 @@
 #!/usr/bin/env python3
-"""
-utils.py - Допоміжні функції та перевірка системи
-"""
 
 import subprocess
 import os
@@ -146,7 +143,7 @@ def test_virtual_joystick():
             print("Virtual joystick not available")
             return False
         
-        print("✓ Virtual joystick created")
+        print("Virtual joystick created")
         
         # Тестові команди
         test_command = DroneCommand(

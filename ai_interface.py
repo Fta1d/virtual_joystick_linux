@@ -1,7 +1,4 @@
 #!/usr/bin/env python3
-"""
-ai_interface.py - Інтерфейс для комунікації з ШІ
-"""
 
 import socket
 import json

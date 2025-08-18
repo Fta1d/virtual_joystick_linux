@@ -1,13 +1,9 @@
 #!/usr/bin/env python3
-"""
-tx12_emulator.py - Основна логіка емулятора TX12 з фінальним виправленням конфлікту керування
-"""
 
 import time
 import threading
 import logging
 import numpy as np
-# Імпортуємо реальні класи з вашого проєкту
 from drone_command import DroneCommand
 from pid_controller import PIDController
 from ai_interface import AIInterface
@@ -18,7 +14,6 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 
 
 class TX12VirtualEmulator:
-    """Емулятор TX12 з віртуальним джойстиком"""
     
     def __init__(self, 
                  ai_port: int = 5555,
@@ -220,9 +215,6 @@ class TX12VirtualEmulator:
         """Оновлення віртуального джойстика"""
         while self.running:
             try:
-                # --- ГОЛОВНЕ ВИПРАВЛЕННЯ ---
-                # Блокуємо цей потік, якщо йде калібрування,
-                # щоб уникнути конфлікту команд.
                 with self.control_lock:
                     if self.control_mode != "CALIBRATING":
                         self.joystick.update(self.current_command)
